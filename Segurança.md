@@ -23,3 +23,12 @@ Outro ponto importante é que os backups também devem ser criptografados, de pr
     * Banco de dados criptogrados
     * Criptografia em back-ups
   * Anonimização
+
+# Técnicas de Autenticação
+
+* Basic HTTP
+* Tokens (JWT)
+* OAuth
+* OpenID Connect
+
+
