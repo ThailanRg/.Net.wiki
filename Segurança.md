@@ -26,9 +26,64 @@ Outro ponto importante é que os backups também devem ser criptografados, de pr
 
 # Técnicas de Autenticação
 
-* Basic HTTP
-* Tokens (JWT)
-* OAuth
-* OpenID Connect
+## Basic HTTP
 
+É a forma mais simples de autenticação.
+Funciona enviando usuário e senha em todas as requisições.
+Esses dados vão no cabeçalho HTTP.
+O problema é que o cliente precisa armazenar usuário e senha, o que pode ser inseguro.
 
+Quando usar: sistemas simples ou quando não há necessidade de segurança mais avançada.
+
+## Tokens (JWT)
+
+A aplicação gera um token depois que o usuário faz login uma vez.
+O usuário envia usuário e senha apenas na primeira requisição.
+Depois disso, todas as requisições usam apenas o token.
+Se o token for perdido, basta fazer login novamente.
+
+Quando usar: sistemas web modernos, principalmente APIs e microsserviços.
+
+## OAuth
+
+É uma técnica mais robusta de autenticação.
+Permite fazer login usando serviços externos, como Google ou GitHub.
+Você não precisa armazenar usuário e senha do cliente.
+A autenticação é delegada para um serviço maior.
+
+Quando usar: login com Google, login com GitHub, login com redes sociais ou serviços externos.
+
+## OpenID Connect
+
+Funciona de forma parecida com o OAuth.
+Usa certificados e um servidor externo de autenticação.
+Permite garantir que o usuário está realmente identificado.
+
+Quando usar: sistemas mais seguros ou integrações com serviços externos de identidade.
+
+# Técnicas de Autorização
+
+## ACL (Access control list)
+
+Funciona com listas de usuários que podem fazer determinadas ações.
+Exemplo: uma lista de administradores pode editar cursos.
+
+Quando usar: quando o sistema precisa definir permissões específicas para grupos de usuários.
+
+##  RBAC (Role-based access control)
+
+Funciona com papéis (roles), como:
+aluno
+instrutor
+administrador
+Um usuário pode ter mais de um papel ao mesmo tempo.
+
+Quando usar: sistemas grandes, principalmente com muitos tipos de usuários.
+
+* On behalf of
+
+É usado quando um microsserviço chama outro microsserviço.
+O serviço precisa enviar a requisição em nome do usuário original.
+Assim, o segundo serviço sabe quem realmente está fazendo a ação.
+
+Quando usar: arquitetura de microsserviços.
