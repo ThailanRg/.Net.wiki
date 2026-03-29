@@ -44,6 +44,11 @@ Se o token for perdido, basta fazer login novamente.
 
 Quando usar: sistemas web modernos, principalmente APIs e microsserviços.
 
+<img width="763" height="331" alt="image" src="https://github.com/user-attachments/assets/8477bb18-3e12-4f9a-b68e-20ca6180d981" />
+
+<img width="557" height="386" alt="image" src="https://github.com/user-attachments/assets/94f72b89-e3a9-46ab-b0c0-fd133fea9dda" />
+
+
 ## OAuth
 
 É uma técnica mais robusta de autenticação.
