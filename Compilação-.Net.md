@@ -11,7 +11,7 @@ Durante essa etapa são criadas duas pastas:
 * obj → contém arquivos intermediários usados para acelerar novas compilações
 * bin → contém os arquivos finais gerados para execução
 
-## 2) Execução
+## 2 - Execução
 
 Depois da compilação, o programa é executado com: dotnet run
 
