@@ -43,7 +43,7 @@ A entrega de microsserviços exige pipeline automatizada, testes automatizados e
 
 ## Deploy
 
-### Conceito de entrega vs. deploy
+### Entrega vs. deploy
 
 #### Conceito
 
