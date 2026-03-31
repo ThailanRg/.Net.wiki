@@ -43,3 +43,62 @@ A entrega de microsserviços exige pipeline automatizada, testes automatizados e
 
 ## Deploy
 
+## Conceito de entrega vs. deploy
+
+### Conceito
+
+> Entrega (delivery): artefato já pronto para produção
+
+* tag no Git
+* pacote distribuível
+* imagem de container
+* arquivo compactado
+
+> Deploy: momento em que essa entrega é efetivamente publicada em produção.
+
+Independência de deploy em microsserviços
+
+Cada microsserviço deve possuir:
+
+* pipeline independente
+* geração de artefato independente
+* versionamento independente
+* possibilidade de deploy em momentos diferentes
+
+Mesmo em monorepo, cada serviço precisa ser construído e implantado separadamente.
+
+> Problema do downtime
+
+* parar o sistema
+* substituir a versão
+* colocar novamente no ar
+
+Por isso, são necessárias estratégias de deploy sem interrupção do serviço.
+
+> Estratégias de deploy apresentadas
+
+* Rolling Upgrade
+* Atualização gradual dos servidores:
+  * remove um servidor antigo
+  * sobe um com a nova versão
+  * repete o processo até todos estarem atualizados
+
+> Requer compatibilidade entre versões.
+* Blue-Green Deployment
+* Uso de dois ambientes:
+  * ambiente atual (blue)
+  * novo ambiente com a nova versão (green)
+
+O tráfego é redirecionado para o novo ambiente somente após validação.
+Permite rollback rápido.
+
+> Feature Toggles
+  * Ativação gradual de funcionalidades:
+    * apenas alguns usuários recebem a nova feature a funcionalidade é monitorada depois é liberada para todos
+
+Permite deploy contínuo sem liberar imediatamente novas funcionalidades.
+
+> Ideia central do texto
+
+O deploy em microsserviços exige artefatos independentes, pipelines automatizadas e estratégias de atualização sem downtime, como rolling upgrade, blue-green deployment e feature toggles. 🚀
+
