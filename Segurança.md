@@ -85,13 +85,16 @@ Um usuário pode ter mais de um papel ao mesmo tempo.
 
 Quando usar: sistemas grandes, principalmente com muitos tipos de usuários.
 
-* On behalf of
+## On behalf of
 
 É usado quando um microsserviço chama outro microsserviço.
 O serviço precisa enviar a requisição em nome do usuário original.
 Assim, o segundo serviço sabe quem realmente está fazendo a ação.
 
 Quando usar: arquitetura de microsserviços.
+
+<img width="762" height="377" alt="image" src="https://github.com/user-attachments/assets/8e1dfc6d-ac1f-4c6d-ab2e-312786b63d1b" />
+
 
 # Quando microsserviços não precisam ser acessados externamente
 
