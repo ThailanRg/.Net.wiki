@@ -43,9 +43,9 @@ A entrega de microsserviços exige pipeline automatizada, testes automatizados e
 
 ## Deploy
 
-## Conceito de entrega vs. deploy
+### Conceito de entrega vs. deploy
 
-### Conceito
+#### Conceito
 
 > Entrega (delivery): artefato já pronto para produção
 
