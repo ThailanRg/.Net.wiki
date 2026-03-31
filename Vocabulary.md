@@ -13,3 +13,26 @@ O serviço de pagamento é downstream do API Gateway. O banco de dados é downst
 **Ou seja**
 
 downstream = o que está depois na cadeia de execução.
+
+# Downtime
+O tempo em que um sistema fica fora do ar ou indisponível.
+
+**Exemplo**
+
+Se um site para de funcionar por 10 minutos:
+isso é 10 minutos de downtime.
+
+ceários reais
+* app não abre
+* site não carrega
+* API não responde
+* servidor caiu
+* banco de dados parou
+
+**Exemplo prático (bem comum em entrevistas)**
+
+Se um sistema funciona 24 horas por dia e fica fora do ar 1 hora:
+
+uptime = 23 horas
+downtime = 1 hora
+
