@@ -1,4 +1,4 @@
-# Necessidade de automação nas entregas
+# Conceito Geral
 
 Em aplicações monolíticas, ainda é possível realizar releases manualmente. Entretanto, em arquiteturas de microsserviços:
 
