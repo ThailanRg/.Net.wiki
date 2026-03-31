@@ -85,7 +85,7 @@ Um usuário pode ter mais de um papel ao mesmo tempo.
 
 Quando usar: sistemas grandes, principalmente com muitos tipos de usuários.
 
-## On behalf of
+## OBO (On behalf of - "Em nome de") 
 
 É usado quando um microsserviço chama outro microsserviço.
 O serviço precisa enviar a requisição em nome do usuário original.
