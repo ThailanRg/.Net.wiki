@@ -92,3 +92,5 @@ O serviço precisa enviar a requisição em nome do usuário original.
 Assim, o segundo serviço sabe quem realmente está fazendo a ação.
 
 Quando usar: arquitetura de microsserviços.
+
+## Perguntas para entrevista
