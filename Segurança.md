@@ -93,7 +93,10 @@ Assim, o segundo serviço sabe quem realmente está fazendo a ação.
 
 Quando usar: arquitetura de microsserviços.
 
-## Quando microsserviços não precisam ser acessados externamente
+# Quando microsserviços não precisam ser acessados externamente
+
+<img width="1002" height="589" alt="image" src="https://github.com/user-attachments/assets/efebf2cc-17ce-4aae-8dce-43e447bb7ece" />
+
 
 > A melhor estratégia
 
