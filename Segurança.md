@@ -142,3 +142,49 @@ Outras práticas
 > Conceito principal
 
 A ideia central é que a segurança de microsserviços não depende apenas do código, mas sim da integração entre arquitetura, infraestrutura e rede, preparando o terreno para o conceito de defense in depth (segurança em múltiplas camadas).
+
+## defense in depth (defesa em profundidade)
+
+> Princípio fundamental da segurança
+
+* Nenhum sistema é 100% seguro
+* O objetivo da segurança não é impedir ataques totalmente
+* O objetivo é reduzir a probabilidade de ataques e dificultar a exploração
+
+Isso significa que a segurança deve ser tratada como camadas de proteção, e não como uma única solução.
+
+> Conceito de Defense in Depth
+
+Defense in depth consiste em utilizar múltiplos mecanismos de segurança ao mesmo tempo, mesmo que alguns sejam redundantes.
+
+Exemplo de camadas:
+
+* Rede virtual privada para microsserviços
+* Restrição de acesso por IP
+* API Gateway como ponto único de entrada
+* Firewall
+* Autenticação
+* Autorização
+* HTTPS para proteção de dados em trânsito
+
+A ideia é que, se uma camada falhar, outra camada ainda protege o sistema.
+
+> Redundância como estratégia de segurança
+
+* Ter apenas um mecanismo de segurança é insuficiente
+* Redundância aumenta a resiliência do sistema
+* Segurança exige trade-off com praticidade e desempenho
+
+Sistemas com dados sensíveis precisam de mais camadas e mais validações, mesmo que isso aumente a complexidade.
+
+> Práticas recomendadas de segurança
+
+* Testar ataques conhecidos, como SQL Injection
+* Tenha uma equipe infosec
+* Realizar pen tests (testes de invasão) periódicos
+* Automatizar testes de segurança
+* Monitorar a aplicação em tempo real
+* Ter uma equipe de segurança para resposta a incidentes
+
+A segurança em microsserviços deve ser tratada como uma arquitetura de múltiplas camadas, envolvendo rede, autenticação, infraestrutura, testes e monitoramento
+
