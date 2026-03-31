@@ -40,3 +40,6 @@ Testes automatizados não são opcionais em microsserviços, pois a validação 
 ## Ideia central
 
 A entrega de microsserviços exige pipeline automatizada, testes automatizados e integração contínua, pois o alto número de serviços e a frequência de deploy tornam o processo manual impraticável.
+
+## Deploy
+
