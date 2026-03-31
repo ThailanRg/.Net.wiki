@@ -93,9 +93,9 @@ Assim, o segundo serviço sabe quem realmente está fazendo a ação.
 
 Quando usar: arquitetura de microsserviços.
 
-# Segurança baseada em rede
+## Quando microsserviços não precisam ser acessados externamente
 
-Quando microsserviços não precisam ser acessados externamente, a melhor estratégia é:
+> A melhor estratégia
 
 Colocá-los dentro de uma rede virtual privada
 Permitir somente comunicação interna entre serviços
@@ -103,37 +103,36 @@ Bloquear completamente acessos externos
 
 Isso reduz significativamente a superfície de ataque e mitiga tentativas de invasão. 🔐
 
-2. Uso do API Gateway como ponto único de entrada
+> Uso do API Gateway como ponto único de entrada
 
-Quando algum cliente externo precisa acessar os microsserviços:
+Quando algum cliente externo precisa acessar os microsserviços: O acesso não deve ser direto. Deve existir um API Gateway como ponto central de comunicação
 
-O acesso não deve ser direto
-Deve existir um API Gateway como ponto central de comunicação
+> Esse gateway permite
 
-Esse gateway permite:
+* Controle de autenticação
+* Monitoramento de tráfego
+* Centralização das políticas de segurança
 
-Controle de autenticação
-Monitoramento de tráfego
-Centralização das políticas de segurança
-3. Proteções implementadas no nível de rede
+> Proteções implementadas no nível de rede
 
 O API Gateway pode trabalhar junto com ferramentas de segurança, como:
 
-Firewall
-Proteção contra SQL Injection
-Mitigação de ataques DoS e DDoS
-Controle de acesso por IP
+* Firewall
+* Proteção contra SQL Injection
+* Mitigação de ataques DoS e DDoS
+* Controle de acesso por IP
 
-Isso significa que muitos ataques podem ser bloqueados antes mesmo de chegar à aplicação. ⚙️
+Isso significa que muitos ataques podem ser bloqueados antes mesmo de chegar à aplicação.
 
-4. Estratégias adicionais de segurança
+> Estratégias adicionais de segurança
 
-O vídeo também apresenta outras práticas importantes:
+Outras práticas
 
-Lista de IPs permitidos (whitelist) para serviços internos
-Restrição de acesso para sistemas administrativos
-Uso de VPN ou rede corporativa para proteger áreas críticas
-Combinação de múltiplas técnicas de proteção
-5. Conceito principal
+* Lista de IPs permitidos (whitelist) para serviços internos
+* Restrição de acesso para sistemas administrativos
+* Uso de VPN ou rede corporativa para proteger áreas críticas
+* Combinação de múltiplas técnicas de proteção
 
-A ideia central é que a segurança de microsserviços não depende apenas do código, mas sim da integração entre arquitetura, infraestrutura e rede, preparando o terreno para o conceito de defense in depth (segurança em múltiplas camadas). 🧠
+> Conceito principal
+
+A ideia central é que a segurança de microsserviços não depende apenas do código, mas sim da integração entre arquitetura, infraestrutura e rede, preparando o terreno para o conceito de defense in depth (segurança em múltiplas camadas).
