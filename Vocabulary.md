@@ -1,3 +1,6 @@
+# Trade-off
+Quando você precisa escolher entre duas coisas e não dá para ter as duas ao mesmo tempo.
+
 # Downstream
 Algo que vem depois em um fluxo.
 Quando falamos em downstream, estamos falando de: um sistema que recebe uma requisição de outro sistema
