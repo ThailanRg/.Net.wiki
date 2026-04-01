@@ -1,5 +1,6 @@
 # Trade-off
 Quando você precisa escolher entre duas coisas e não dá para ter as duas ao mesmo tempo.
+
 **Exemplo** 
 Tivemos que fazer um trade-off entre desempenho e segurança
 
